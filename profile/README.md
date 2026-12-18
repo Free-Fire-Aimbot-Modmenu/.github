@@ -7,7 +7,7 @@
 <br>
 
 <div align="center">
-<a href="https://gistgithub.live/Free_Fire_Aim_Bot_Radar">
+<a href="https://gistgithub.live/Free_Fire">
 <img src="https://i.ibb.co/j9rKM20b/button.png" width="360" alt="Free Fire Aim Bot and Radar for Windows"/>
 </a>
 
