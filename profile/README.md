@@ -26,7 +26,7 @@
 ---
 
 <div align="center">
-<img src="https://i.ytimg.com/vi/NL9oW1fuWys/maxresdefault.jpg" width="1080" alt="Free Fire Aim Bot and Radar Preview"/>
+<img src="https://repository-images.githubusercontent.com/1380203731/51e57252-6dc2-42fb-a9b0-4d791c2a9186" width="1080" alt="Free Fire Aim Bot and Radar Preview"/>
 </div>
 
 ## 🧠 Overview
